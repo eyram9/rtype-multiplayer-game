@@ -1,0 +1,75 @@
+{
+  "name": "Space Corridor",
+  "backgroundTexture": "assets/textures/back1.jpg",
+  "backgroundMusic": "assets/music/game-background-sound-342336.ogg",
+  "duration": 120.0,
+  "enemies": [
+    {
+      "type": "basic",
+      "spawnTime": 5.0,
+      "position": [800, 200],
+      "velocity": [-100, 0],
+      "health": 1,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "basic",
+      "spawnTime": 7.0,
+      "position": [800, 300],
+      "velocity": [-100, 0],
+      "health": 1,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "zigzag",
+      "spawnTime": 15.0,
+      "position": [800, 150],
+      "velocity": [-80, 0],
+      "health": 2,
+      "movementPattern": "zigzag"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 25.0,
+      "position": [800, 250],
+      "velocity": [-60, 0],
+      "health": 2,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "big",
+      "spawnTime": 40.0,
+      "position": [800, 200],
+      "velocity": [-50, 0],
+      "health": 5,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "shooter",
+      "spawnTime": 60.0,
+      "position": [800, 100],
+      "velocity": [-40, 0],
+      "health": 3,
+      "movementPattern": "zigzag"
+    }
+  ],
+  "powerUps": [
+    {
+      "type": "force",
+      "spawnTime": 30.0,
+      "position": [400, 200]
+    },
+    {
+      "type": "speed",
+      "spawnTime": 50.0,
+      "position": [400, 300]
+    }
+  ],
+  "boss": {
+    "type": "dobkeratops",
+    "spawnTime": 100.0,
+    "position": [700, 200],
+    "health": 50,
+    "attackPatterns": ["straight_shot", "spread_shot", "charge"]
+  }
+}

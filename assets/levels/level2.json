@@ -1,0 +1,128 @@
+{
+  "name": "Asteroid Field",
+  "backgroundTexture": "assets/textures/back2.jpeg",
+  "backgroundMusic": "assets/music/gulag.ogg",
+  "duration": 150.0,
+  "enemies": [
+    {
+      "type": "wave",
+      "spawnTime": 3.0,
+      "position": [800, 100],
+      "velocity": [-90, 0],
+      "health": 2,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 5.0,
+      "position": [800, 300],
+      "velocity": [-90, 0],
+      "health": 2,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "zigzag",
+      "spawnTime": 10.0,
+      "position": [800, 200],
+      "velocity": [-70, 0],
+      "health": 2,
+      "movementPattern": "zigzag"
+    },
+    {
+      "type": "big",
+      "spawnTime": 20.0,
+      "position": [800, 150],
+      "velocity": [-60, 0],
+      "health": 5,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "big",
+      "spawnTime": 22.0,
+      "position": [800, 250],
+      "velocity": [-60, 0],
+      "health": 5,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "shooter",
+      "spawnTime": 35.0,
+      "position": [800, 80],
+      "velocity": [-50, 0],
+      "health": 3,
+      "movementPattern": "zigzag"
+    },
+    {
+      "type": "shooter",
+      "spawnTime": 37.0,
+      "position": [800, 320],
+      "velocity": [-50, 0],
+      "health": 3,
+      "movementPattern": "zigzag"
+    },
+    {
+      "type": "armored",
+      "spawnTime": 60.0,
+      "position": [800, 200],
+      "velocity": [-30, 0],
+      "health": 8,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 80.0,
+      "position": [800, 120],
+      "velocity": [-80, 0],
+      "health": 2,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 82.0,
+      "position": [800, 180],
+      "velocity": [-80, 0],
+      "health": 2,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 84.0,
+      "position": [800, 240],
+      "velocity": [-80, 0],
+      "health": 2,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 86.0,
+      "position": [800, 280],
+      "velocity": [-80, 0],
+      "health": 2,
+      "movementPattern": "wave"
+    }
+  ],
+  "powerUps": [
+    {
+      "type": "force",
+      "spawnTime": 25.0,
+      "position": [400, 150]
+    },
+    {
+      "type": "speed",
+      "spawnTime": 45.0,
+      "position": [400, 250]
+    },
+    {
+      "type": "health",
+      "spawnTime": 70.0,
+      "position": [400, 200]
+    }
+  ],
+  "boss": {
+    "type": "big_ship",
+    "spawnTime": 120.0,
+    "position": [650, 200],
+    "health": 100,
+    "attackPatterns": ["missile_barrage", "laser_sweep", "ram_attack"]
+  }
+}

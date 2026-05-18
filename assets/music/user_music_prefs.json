@@ -1,0 +1,12 @@
+{
+  "assignments" : 
+  {
+    "boss" : "boss_theme",
+    "combat" : "combat_3",
+    "menu" : "menu_theme"
+  },
+  "shuffleCombat" : false,
+  "version" : "1.0"
+}
+
+

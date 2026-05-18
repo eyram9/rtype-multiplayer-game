@@ -1,0 +1,3 @@
+/home/rafickmalick/tek3/G-CPP-500-COT-5-1-rtype-5/server/build/CMakeFiles/rtype_server.dir
+/home/rafickmalick/tek3/G-CPP-500-COT-5-1-rtype-5/server/build/CMakeFiles/edit_cache.dir
+/home/rafickmalick/tek3/G-CPP-500-COT-5-1-rtype-5/server/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,96 @@
+{
+  "name": "New Level",
+  "backgroundTexture": "assets/textures/back1.jpg",
+  "backgroundMusic": "assets/music/game-background-sound-342336.ogg",
+  "duration": 60,
+  "enemies": [
+    {
+      "type": "basic",
+      "spawnTime": 0,
+      "position": [621.333, 137.496],
+      "velocity": [-100, 0],
+      "health": 50,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "basic",
+      "spawnTime": 0,
+      "position": [780.267, 282.588],
+      "velocity": [-100, 0],
+      "health": 50,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "basic",
+      "spawnTime": 0,
+      "position": [860.267, 94.1958],
+      "velocity": [-100, 0],
+      "health": 50,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "basic",
+      "spawnTime": 0,
+      "position": [901.333, 324.368],
+      "velocity": [-100, 0],
+      "health": 50,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "basic",
+      "spawnTime": 0,
+      "position": [820.8, 462.623],
+      "velocity": [-100, 0],
+      "health": 50,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "basic",
+      "spawnTime": 0,
+      "position": [594.133, 406.409],
+      "velocity": [-100, 0],
+      "health": 50,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "basic",
+      "spawnTime": 0,
+      "position": [476.8, 265.116],
+      "velocity": [-100, 0],
+      "health": 50,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "basic",
+      "spawnTime": 0,
+      "position": [484.8, 455.786],
+      "velocity": [-100, 0],
+      "health": 50,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "basic",
+      "spawnTime": 0,
+      "position": [683.2, 247.644],
+      "velocity": [-100, 0],
+      "health": 50,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "basic",
+      "spawnTime": 0,
+      "position": [697.6, 423.881],
+      "velocity": [-100, 0],
+      "health": 50,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "basic",
+      "spawnTime": 0,
+      "position": [806.4, 296.261],
+      "velocity": [-100, 0],
+      "health": 50,
+      "movementPattern": "straight"
+    }
+  ]
+}

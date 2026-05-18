@@ -1,0 +1,290 @@
+{
+  "name": "Alien Hive",
+  "backgroundTexture": "assets/textures/back1.jpg",
+  "backgroundMusic": "assets/music/game-background-sound-342336.ogg",
+  "duration": 180.0,
+  "enemies": [
+    {
+      "type": "basic",
+      "spawnTime": 3.0,
+      "position": [800, 150],
+      "velocity": [-110, 0],
+      "health": 1,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "basic",
+      "spawnTime": 5.0,
+      "position": [800, 220],
+      "velocity": [-110, 0],
+      "health": 1,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "basic",
+      "spawnTime": 7.0,
+      "position": [800, 290],
+      "velocity": [-110, 0],
+      "health": 1,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 12.0,
+      "position": [800, 100],
+      "velocity": [-100, 0],
+      "health": 2,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 15.0,
+      "position": [800, 250],
+      "velocity": [-100, 0],
+      "health": 2,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "zigzag",
+      "spawnTime": 20.0,
+      "position": [800, 180],
+      "velocity": [-90, 0],
+      "health": 2,
+      "movementPattern": "zigzag"
+    },
+    {
+      "type": "zigzag",
+      "spawnTime": 22.0,
+      "position": [800, 320],
+      "velocity": [-90, 0],
+      "health": 2,
+      "movementPattern": "zigzag"
+    },
+    {
+      "type": "shooter",
+      "spawnTime": 30.0,
+      "position": [800, 150],
+      "velocity": [-70, 0],
+      "health": 4,
+      "movementPattern": "zigzag"
+    },
+    {
+      "type": "shooter",
+      "spawnTime": 33.0,
+      "position": [800, 280],
+      "velocity": [-70, 0],
+      "health": 4,
+      "movementPattern": "zigzag"
+    },
+    {
+      "type": "big",
+      "spawnTime": 40.0,
+      "position": [800, 200],
+      "velocity": [-60, 0],
+      "health": 6,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 48.0,
+      "position": [800, 120],
+      "velocity": [-95, 0],
+      "health": 2,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 50.0,
+      "position": [800, 200],
+      "velocity": [-95, 0],
+      "health": 2,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 52.0,
+      "position": [800, 280],
+      "velocity": [-95, 0],
+      "health": 2,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "zigzag",
+      "spawnTime": 60.0,
+      "position": [800, 100],
+      "velocity": [-85, 0],
+      "health": 3,
+      "movementPattern": "zigzag"
+    },
+    {
+      "type": "zigzag",
+      "spawnTime": 62.0,
+      "position": [800, 250],
+      "velocity": [-85, 0],
+      "health": 3,
+      "movementPattern": "zigzag"
+    },
+    {
+      "type": "zigzag",
+      "spawnTime": 64.0,
+      "position": [800, 400],
+      "velocity": [-85, 0],
+      "health": 3,
+      "movementPattern": "zigzag"
+    },
+    {
+      "type": "shooter",
+      "spawnTime": 70.0,
+      "position": [800, 150],
+      "velocity": [-65, 0],
+      "health": 5,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "shooter",
+      "spawnTime": 73.0,
+      "position": [800, 280],
+      "velocity": [-65, 0],
+      "health": 5,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "big",
+      "spawnTime": 80.0,
+      "position": [800, 200],
+      "velocity": [-55, 0],
+      "health": 8,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "big",
+      "spawnTime": 82.0,
+      "position": [800, 350],
+      "velocity": [-55, 0],
+      "health": 8,
+      "movementPattern": "straight"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 90.0,
+      "position": [800, 100],
+      "velocity": [-100, 0],
+      "health": 3,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 92.0,
+      "position": [800, 150],
+      "velocity": [-100, 0],
+      "health": 3,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 94.0,
+      "position": [800, 200],
+      "velocity": [-100, 0],
+      "health": 3,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 96.0,
+      "position": [800, 250],
+      "velocity": [-100, 0],
+      "health": 3,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "wave",
+      "spawnTime": 98.0,
+      "position": [800, 300],
+      "velocity": [-100, 0],
+      "health": 3,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "zigzag",
+      "spawnTime": 105.0,
+      "position": [800, 120],
+      "velocity": [-80, 0],
+      "health": 4,
+      "movementPattern": "zigzag"
+    },
+    {
+      "type": "zigzag",
+      "spawnTime": 107.0,
+      "position": [800, 220],
+      "velocity": [-80, 0],
+      "health": 4,
+      "movementPattern": "zigzag"
+    },
+    {
+      "type": "zigzag",
+      "spawnTime": 109.0,
+      "position": [800, 320],
+      "velocity": [-80, 0],
+      "health": 4,
+      "movementPattern": "zigzag"
+    },
+    {
+      "type": "shooter",
+      "spawnTime": 115.0,
+      "position": [800, 150],
+      "velocity": [-60, 0],
+      "health": 6,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "shooter",
+      "spawnTime": 117.0,
+      "position": [800, 250],
+      "velocity": [-60, 0],
+      "health": 6,
+      "movementPattern": "wave"
+    },
+    {
+      "type": "shooter",
+      "spawnTime": 119.0,
+      "position": [800, 350],
+      "velocity": [-60, 0],
+      "health": 6,
+      "movementPattern": "wave"
+    }
+  ],
+  "powerUps": [
+    {
+      "type": "force",
+      "spawnTime": 20.0,
+      "position": [400, 180]
+    },
+    {
+      "type": "speed",
+      "spawnTime": 45.0,
+      "position": [500, 250]
+    },
+    {
+      "type": "force",
+      "spawnTime": 70.0,
+      "position": [600, 200]
+    },
+    {
+      "type": "health",
+      "spawnTime": 85.0,
+      "position": [350, 180]
+    },
+    {
+      "type": "force",
+      "spawnTime": 110.0,
+      "position": [450, 220]
+    }
+  ],
+  "boss": {
+    "type": "hive_queen",
+    "spawnTime": 130.0,
+    "position": [650, 200],
+    "health": 80,
+    "attackPatterns": ["spawn_supporters", "laser_beam", "acid_spread", "final_rage"]
+  }
+}

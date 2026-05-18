@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "tracks": [
+    {
+      "id": "menu_theme",
+      "title": "Gulag",
+      "file": "assets/music/gulag.ogg",
+      "contexts": ["menu", "settings"],
+      "defaultVolume": 0.5
+    },
+    {
+      "id": "combat_1",
+      "title": "Track 1",
+      "file": "assets/music/track1.ogg",
+      "contexts": ["combat"],
+      "defaultVolume": 0.6
+    },
+    {
+      "id": "combat_2",
+      "title": "Track 2",
+      "file": "assets/music/track2.ogg",
+      "contexts": ["combat"],
+      "defaultVolume": 0.6
+    },
+    {
+      "id": "combat_3",
+      "title": "Game Background",
+      "file": "assets/music/game-background-sound-342336.ogg",
+      "contexts": ["combat"],
+      "defaultVolume": 0.5
+    },
+    {
+      "id": "boss_theme",
+      "title": "Track 3",
+      "file": "assets/music/track3.ogg",
+      "contexts": ["boss"],
+      "defaultVolume": 0.7
+    }
+  ],
+  "contextPriority": ["boss", "combat", "menu", "settings"]
+}
+
+
+
+
+

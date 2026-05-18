@@ -1,0 +1,255 @@
+{
+  "version": "1.0",
+  "theme": {
+    "name": "rtype_default",
+    "primaryColor": "#4682B4",
+    "secondaryColor": "#6495ED", 
+    "accentColor": "#FFD700",
+    "textColor": "#FFFFFF",
+    "fontFamily": "Breaking Road.ttf",
+    "defaultFontSize": 24,
+    "customColors": {
+      "healthBar": "#FF0000",
+      "forceIndicator": "#00FF00",
+      "bossHealth": "#FF4500"
+    }
+  },
+  "menus": [
+    {
+      "id": "main_menu",
+      "name": "Main Menu",
+      "backgroundTexture": "assets/textures/menu_background.png",
+      "backgroundColor": "#141E2A",
+      "scriptFile": "scripts/main_menu.lua",
+      "elements": [
+        {
+          "id": "title_label",
+          "type": "label",
+          "position": [412, 100],
+          "size": [200, 72],
+          "text": "R-TYPE",
+          "textColor": "#FFFFFF",
+          "fontSize": 72,
+          "customProperties": {
+            "style": "bold",
+            "alignment": "center"
+          }
+        },
+        {
+          "id": "play_button",
+          "type": "button",
+          "position": [412, 300],
+          "size": [200, 60],
+          "text": "PLAY",
+          "backgroundColor": "#4682B4",
+          "hoverColor": "#6495ED",
+          "textColor": "#FFFFFF",
+          "fontSize": 24,
+          "scriptFile": "scripts/play_button.lua"
+        },
+        {
+          "id": "settings_button",
+          "type": "button",
+          "position": [412, 380],
+          "size": [200, 60],
+          "text": "SETTINGS",
+          "backgroundColor": "#4682B4",
+          "hoverColor": "#6495ED",
+          "textColor": "#FFFFFF",
+          "fontSize": 24,
+          "scriptFile": "scripts/settings_button.lua"
+        },
+        {
+          "id": "exit_button",
+          "type": "button",
+          "position": [412, 460],
+          "size": [200, 60],
+          "text": "EXIT",
+          "backgroundColor": "#4682B4",
+          "hoverColor": "#6495ED",
+          "textColor": "#FFFFFF",
+          "fontSize": 24,
+          "scriptFile": "scripts/exit_button.lua"
+        }
+      ]
+    },
+    {
+      "id": "settings_menu",
+      "name": "Settings Menu",
+      "backgroundTexture": "assets/textures/menu_background.png",
+      "backgroundColor": "#141E2A",
+      "scriptFile": "scripts/settings_menu.lua",
+      "elements": [
+        {
+          "id": "settings_title",
+          "type": "label",
+          "position": [412, 50],
+          "size": [200, 50],
+          "text": "SETTINGS",
+          "textColor": "#FFFFFF",
+          "fontSize": 48,
+          "customProperties": {
+            "style": "bold",
+            "alignment": "center"
+          }
+        },
+        {
+          "id": "volume_label",
+          "type": "label",
+          "position": [200, 150],
+          "size": [150, 30],
+          "text": "Volume:",
+          "textColor": "#FFFFFF",
+          "fontSize": 24
+        },
+        {
+          "id": "volume_slider",
+          "type": "slider",
+          "position": [350, 150],
+          "size": [200, 30],
+          "backgroundColor": "#4682B4",
+          "accentColor": "#FFD700",
+          "customProperties": {
+            "minValue": "0",
+            "maxValue": "100",
+            "defaultValue": "50"
+          }
+        },
+        {
+          "id": "back_button",
+          "type": "button",
+          "position": [412, 400],
+          "size": [200, 60],
+          "text": "BACK",
+          "backgroundColor": "#4682B4",
+          "hoverColor": "#6495ED",
+          "textColor": "#FFFFFF",
+          "fontSize": 24,
+          "scriptFile": "scripts/back_button.lua"
+        }
+      ]
+    },
+    {
+      "id": "hud",
+      "name": "In-Game HUD",
+      "backgroundColor": "#00000000",
+      "scriptFile": "scripts/hud.lua",
+      "elements": [
+        {
+          "id": "score_label",
+          "type": "label",
+          "position": [20, 20],
+          "size": [200, 30],
+          "text": "Score: 0",
+          "textColor": "#FFFFFF",
+          "fontSize": 24,
+          "customProperties": {
+            "dynamic": "true",
+            "updateFunction": "updateScore"
+          }
+        },
+        {
+          "id": "lives_label",
+          "type": "label",
+          "position": [20, 50],
+          "size": [200, 30],
+          "text": "Lives: 3",
+          "textColor": "#FFFFFF",
+          "fontSize": 24,
+          "customProperties": {
+            "dynamic": "true",
+            "updateFunction": "updateLives"
+          }
+        },
+        {
+          "id": "health_bar_bg",
+          "type": "panel",
+          "position": [20, 80],
+          "size": [200, 20],
+          "backgroundColor": "#333333",
+          "customProperties": {
+            "type": "health_bar_background"
+          }
+        },
+        {
+          "id": "health_bar_fill",
+          "type": "progress_bar",
+          "position": [20, 80],
+          "size": [200, 20],
+          "backgroundColor": "#FF0000",
+          "customProperties": {
+            "type": "health_bar",
+            "maxValue": "100",
+            "currentValue": "100"
+          }
+        },
+        {
+          "id": "force_indicator",
+          "type": "panel",
+          "position": [850, 20],
+          "size": [50, 50],
+          "backgroundColor": "#00FF00",
+          "customProperties": {
+            "type": "force_indicator",
+            "visible": "false"
+          }
+        },
+        {
+          "id": "force_charge_bar",
+          "type": "progress_bar",
+          "position": [850, 80],
+          "size": [50, 10],
+          "backgroundColor": "#FFD700",
+          "customProperties": {
+            "type": "force_charge",
+            "maxValue": "100",
+            "currentValue": "0"
+          }
+        },
+        {
+          "id": "boss_health_bg",
+          "type": "panel",
+          "position": [200, 50],
+          "size": [600, 30],
+          "backgroundColor": "#333333",
+          "customProperties": {
+            "type": "boss_health_background",
+            "visible": "false"
+          }
+        },
+        {
+          "id": "boss_health_fill",
+          "type": "progress_bar",
+          "position": [200, 50],
+          "size": [600, 30],
+          "backgroundColor": "#FF4500",
+          "customProperties": {
+            "type": "boss_health",
+            "maxValue": "1000",
+            "currentValue": "1000",
+            "visible": "false"
+          }
+        },
+        {
+          "id": "boss_name_label",
+          "type": "label",
+          "position": [200, 20],
+          "size": [600, 30],
+          "text": "",
+          "textColor": "#FF4500",
+          "fontSize": 24,
+          "customProperties": {
+            "type": "boss_name",
+            "visible": "false",
+            "alignment": "center"
+          }
+        }
+      ]
+    }
+  ],
+  "globalScripts": {
+    "common_functions": "scripts/common_functions.lua",
+    "input_handling": "scripts/input_handling.lua",
+    "animation_helpers": "scripts/animation_helpers.lua"
+  }
+}
